@@ -1,4 +1,4 @@
-## SMO_FixPack.js
+### SMO_FixPack.js
 
 The bug fixing was focused on the build 1128, but I can also try and help with other bugs on KageDesu's discord channel, maybe even add some other bug fixes to the pack.
 
