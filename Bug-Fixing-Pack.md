@@ -1,16 +1,16 @@
 ### SMO_FixPack.js
 
-The bug fixing was focused on the build 1128, but I can also try and help with other bugs on KageDesu's discord channel, maybe even add some other bug fixes to the pack.
+Many of these bugs were already fixed by KageDesu on the latest build of AABS, but those who use older builds (public builds) may still find some bugs on the plugin, that's why this plugin is focused on the build 1128, but you'll have no problem using it on later builds, it can even fix some recent bugs.
 
 ### What does this plugin fix?
 
 * **Game Crashes**
 
-When loading a saved game you may come across the messages:
+When loading a saved game you may come across one of the messages:
 
-"Cannot read property 'concat' of undefined" and "Cannot read property 'inBattle' of undefined"
+"**Cannot read property 'concat' of undefined**" or "**Cannot read property 'inBattle' of undefined**"
 
-Both messages appear with a crash report, but both were fixed on this pack.
+Both messages appear with a crash reports, but both were fixed with this plugin.
 
 * **Bush effect not working**
 
