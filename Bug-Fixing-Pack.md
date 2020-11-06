@@ -2,8 +2,9 @@
 
 Many of these bugs were already fixed by KageDesu on the latest build of AABS, but those who use older builds (or public builds) may still find some bugs on the plugin, that's why this plugin is focused on the build 1128, but you'll have no problem using it on later builds, in fact, it can even fix some recent bugs.
 
-[Download Plugin](https://github.com/SMO-Valadorn/AABS-Mods/blob/main/Mods/AABS_FixPack.js) - Raw file (Use RMB and click on "Save as...")  
-**LICENCE**: MIT License (Free for commercial and non-commercial projects)
+[Download Plugin](https://github.com/SMO-Valadorn/AABS-Mods/blob/main/Mods/AABS_FixPack.js) - Raw file (Use RMB and click on "Save as...")
+
+**LICENCE**: [MIT License](https://github.com/SMO-Valadorn/AABS-Mods/blob/main/LICENSE) (free for commercial and non-commercial projects)
 
 ## How to use  
 This plugin is plug-and-play, there's no setup necessary, just make sure to place it beneath Alpha ABS on the plugin manager's list.
