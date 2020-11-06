@@ -59,7 +59,7 @@ The target circle may look weird on certain enemies, that's why now you may add 
 ![](https://github.com/SMO-Valadorn/hello-world/blob/master/Images/tCircleYOffSetEnemy.png)
 ![](https://github.com/SMO-Valadorn/hello-world/blob/master/Images/tCircleYOffSet2.png)
 
-* **REPOSITIONING THE <ABS:1> VECTOR**  
+* **REPOSITIONING THE <<ABS:1>> VECTOR**  
 For default, if you don't add some height to the vector's sprite it'll look like the player is casting with it's feet, but now you can add an offset to it!
 
     - **<<vectorOffSetY:x>>** -> adds an offset of x pixels on the Y axis, but only if the player is facing left or right;
