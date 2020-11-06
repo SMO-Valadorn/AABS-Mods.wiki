@@ -1,4 +1,4 @@
-## SMO_FixPack.js
+## AABS_FixPack.js
 
 Many of these bugs were already fixed by KageDesu on the latest build of AABS, but those who use older builds (or public builds) may still find some bugs on the plugin, that's why this plugin is focused on the build 1128, but you'll have no problem using it on later builds, in fact, it can even fix some recent bugs.
 
